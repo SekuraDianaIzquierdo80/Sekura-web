@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sekúra de Diana Izquierdo | Cartografía humana en Pueblo Bello</title>
+  <script>
+    function abrirSeccionTrasladada() {
+      if (['#generalidades', '#arquitectura', '#blog'].includes(location.hash)) {
+        location.replace('proyecto.html' + location.hash);
+      }
+    }
+    abrirSeccionTrasladada();
+    window.addEventListener('hashchange', abrirSeccionTrasladada);
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+</head>
+<body>
+
+  <div class="aura-bg" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <div class="blob blob-4"></div>
+    <div class="blob blob-5"></div>
+    <div class="blob blob-6"></div>
+    <div class="blob blob-7"></div>
+  </div>
+
+  <svg class="nav-filter-defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <filter id="nav-glass-refraction" color-interpolation-filters="sRGB">
+        <feTurbulence type="fractalNoise" baseFrequency="0.012 0.055" numOctaves="1" seed="7" result="ripple" />
+        <feDisplacementMap in="SourceGraphic" in2="ripple" scale="16" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+    </defs>
+  </svg>
+
+  <header class="navbar">
+    <a href="#inicio" class="nav-brand">SEKÚRA<small>de Diana Izquierdo</small></a>
+    <nav class="nav-links" aria-label="Navegación principal">
+      <span class="nav-group" role="group" aria-label="Página principal">
+        <a href="#directora">Fundadora</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#alojamiento">Alojamiento</a>
+        <a href="#metodo">Método</a>
+        <a href="#contacto">Contacto</a>
+        <progress class="nav-progress" max="100" value="0" aria-label="Progreso de lectura de esta página"></progress>
+      </span>
+      <span class="nav-group nav-secondary" role="group" aria-label="Página del proyecto">
+        <a href="proyecto.html#generalidades">Proyecto</a>
+        <a href="proyecto.html#arquitectura">Cartografías</a>
+        <a href="proyecto.html#blog">Bitácora</a>
+      </span>
+    </nav>
+  </header>
+
+  <main>
+    <section id="inicio" class="hero">
+      <div class="hero-content">
+        <span class="eyebrow">Pueblo Bello · Sierra Nevada de Santa Marta</span>
+        <h1 class="gradient-title">SEKÚRA</h1>
+        <p class="founder-line">Un proyecto de Diana Izquierdo</p>
+        <p class="hero-subtitle">Cartografía humana para acompañarte en decisiones, vínculos y transiciones. Desde cualquier lugar del mundo o en una estancia en Pueblo Bello.</p>
+        <div class="hero-actions">
+          <a href="#directora" class="btn-primary">Conoce a la fundadora</a>
+          <a href="#servicios" class="btn-secondary">Explorar los servicios</a>
+          <button type="button" class="btn-secondary" data-open-category="manifiesto">Leer el manifiesto</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="directora" class="section container">
+      <div class="director-grid glass-card">
+        <div class="director-portrait">
+          <img src="images/diana-izquierdo.jpg" width="1440" height="1238" alt="Retrato en blanco y negro de Diana del Rosario Izquierdo Mora, fundadora de Sekúra" />
+        </div>
+        <div class="director-bio">
+          <span class="eyebrow">Fundadora de Sekúra</span>
+          <h2>Diana del Rosario Izquierdo Mora</h2>
+          <p class="lead-text">Psicóloga social y doctora en Psicología Social y de las Organizaciones.</p>
+          <p>En su trabajo en salud mental intercultural y en procesos comunitarios, Diana aprendió a escuchar cómo una misma situación cambia de sentido según la historia, la cultura y las relaciones de cada persona. El enfoque diferencial que orienta su trayectoria también dio origen a Sekúra.</p>
+          <p>Desde Pueblo Bello, en el Cesar, Diana impulsa este proyecto con la aspiración de convertirlo en un instituto de cartografía humana. Imagina un lugar donde estudiar, conversar y aprender tanto de la psicología como de quienes habitan y cultivan el territorio.</p>
+          <button type="button" class="btn-primary" data-open-category="carta-fundadora">Leer carta completa de la fundadora</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="servicios" class="section services container" aria-labelledby="servicios-titulo">
+      <header class="services-intro">
+        <div>
+          <span class="eyebrow">Servicios de Sekúra · Diana Izquierdo</span>
+          <h2 id="servicios-titulo">Acompañamiento en cartografía humana</h2>
+          <p>Tal vez estés ante una decisión personal o un equipo necesite entender por qué se repite un conflicto. En Sekúra, Diana Izquierdo parte de esa pregunta para trabajar contigo. Con Human Cartography™ sitúas lo que ocurre en tu historia, tus vínculos y tu entorno. Con el Método Sekúra™ eliges una acción posible y vuelves sobre ella para ver qué cambió.</p>
+          <p><strong>La mayoría de los servicios se pueden realizar en línea desde cualquier parte del mundo.</strong> Si buscas dedicar unos días al proceso, el alojamiento de Pueblo Bello ofrece el entorno más completo para combinar el acompañamiento con caminatas, conversación y aprendizaje en el territorio.</p>
+          <div class="category-buttons-row">
+            <a href="#a-distancia" class="btn-primary">Ver servicios a distancia</a>
+            <a href="#en-pueblo-bello" class="btn-secondary">Explorar la estancia</a>
+          </div>
+        </div>
+      </header>
+
+      <section id="a-distancia" class="section services-section" aria-labelledby="distancia-titulo">
+        <h2 id="distancia-titulo">Procesos que puedes hacer a distancia</h2>
+        <div class="service-cards">
+          <article class="glass-card">
+            <h3>Cartografía personal y relacional</h3>
+            <p>Para quien atraviesa una transición, quiere explorar su propósito o necesita tomar una decisión. En conversación con Diana, trazas un mapa de lo que sientes, los relatos que das por ciertos, las personas implicadas, el contexto y el momento que vives.</p>
+            <p>Puedes llevarte una pregunta más precisa, reconocer un apoyo o preparar una conversación pendiente. Si te interesa trabajar con imágenes, relatos o astrología, su uso es voluntario y reflexivo. Tú decides qué significado tienen en tu historia.</p>
+          </article>
+          <article class="glass-card">
+            <h3>Cartografía de liderazgo</h3>
+            <p><i lang="en">Leadership Cartography</i> se dirige a líderes, emprendedores y equipos. El punto de partida puede ser una decisión difícil de delegar o una tensión entre los valores que el equipo expresa y su forma cotidiana de trabajar.</p>
+            <p>Se examinan los vínculos, las responsabilidades y las personas afectadas por esa decisión. A partir de esa lectura se puede ensayar un acuerdo y definir cuándo revisar sus efectos.</p>
+          </article>
+          <article class="glass-card">
+            <h3>Consultoría para organizaciones</h3>
+            <p>En Sekúra Consulting, la pregunta abarca a la organización. ¿Dónde se pierde información entre áreas? ¿Cómo afecta un cambio de estrategia a quienes lo llevan a la práctica?</p>
+            <p>El trabajo reúne perspectivas para cartografiar cultura, relaciones e impacto. Esa lectura compartida ayuda a decidir qué práctica ajustar, quién puede hacerse cargo y qué señales conviene observar después.</p>
+          </article>
+          <article class="glass-card">
+            <h3>Formación en cartografía humana</h3>
+            <p>Sekúra Academy es la línea de aprendizaje para profesionales, equipos docentes y universidades. Sus temas incluyen psicología, lenguajes simbólicos, facilitación y pedagogías del territorio.</p>
+            <p>La parte formativa se puede trabajar en línea con casos, conversación y práctica. Por ejemplo, un grupo puede construir las cinco cartografías de una misma situación y comparar qué decisiones aparecen en cada lectura. Consulta los formatos y las convocatorias disponibles.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="en-pueblo-bello" class="section services-section" aria-labelledby="estancia-titulo">
+        <div class="services-stay">
+          <img src="images/alojamiento/camino-de-ladera.jpg" width="1280" height="963" loading="lazy" alt="Camino de tierra por una ladera verde de Pueblo Bello" />
+          <div>
+            <span class="eyebrow">Alojamiento · Pueblo Bello, Cesar</span>
+            <h2 id="estancia-titulo">Tiempo y lugar para profundizar</h2>
+            <p>Durante la estancia, una pregunta que surge en conversación puede acompañarte por un sendero y volver a la mesa con otro sentido. La hospitalidad, el ritmo de la montaña y el contacto con quienes cultivan café y cacao dan al proceso una continuidad difícil de reunir en una sola sesión.</p>
+            <a class="btn-secondary btn-sm" href="#alojamiento">Ver las fotos del alojamiento</a>
+          </div>
+        </div>
+        <div class="service-cards">
+          <article class="glass-card">
+            <h3>Retiro Inner Maps</h3>
+            <p>Estancia presencial de bienestar y aprendizaje para quien busca dedicar tiempo a una pregunta personal. Alterna naturaleza, silencio, conversación y reflexión guiada. El cierre deja espacio para decidir cómo incorporar lo vivido al regresar a casa.</p>
+          </article>
+          <article class="glass-card">
+            <h3>De la Mata a la Taza</h3>
+            <p>Experiencia presencial para viajeros, grupos y equipos interesados en el café y el cacao. Los recorridos, las catas guiadas y los talleres permiten seguir el cultivo y la transformación del grano, conocer su procedencia y reconocer el trabajo de quienes lo producen. El recorrido se acuerda con los productores participantes.</p>
+          </article>
+        </div>
+        <article class="service-lab">
+          <h3>Territory Lab · Proyectos con el territorio</h3>
+          <p>Para comunidades, universidades y organizaciones con una pregunta compartida sobre cultura, conservación o innovación social. El diseño del proyecto y el seguimiento pueden hacerse a distancia. La observación de campo y los encuentros locales se acuerdan en Pueblo Bello con quienes participan y deciden qué conocimientos compartir.</p>
+        </article>
+      </section>
+
+      <section class="services-contact glass-card" aria-labelledby="consulta-titulo">
+        <h2 id="consulta-titulo">¿Qué te gustaría trabajar?</h2>
+        <p>Cuéntanos si la consulta es para ti, para un equipo o para un grupo, y si prefieres comenzar en línea o en Pueblo Bello. Con esa información se puede conversar sobre el alcance, el formato y la disponibilidad de la experiencia.</p>
+        <a href="#contacto" class="btn-primary">Consultar con Sekúra</a>
+      </section>
+    </section>
+
+    <section id="alojamiento" class="section container" aria-labelledby="alojamiento-titulo">
+      <div class="portfolio-heading">
+        <span class="eyebrow">Sekúra · Diana Izquierdo</span>
+        <h2 id="alojamiento-titulo">Alojamiento en Pueblo Bello</h2>
+        <p class="section-desc">Un recorrido en fotografías por los exteriores y su entorno, desde el techo de palma hasta el agua que baja entre las rocas.</p>
+      </div>
+      <div class="photo-portfolio">
+        <figure>
+          <a href="images/alojamiento/casa-de-palma.jpg" aria-label="Ampliar foto: La casa de palma">
+            <img src="images/alojamiento/casa-de-palma-mini.jpg" width="760" height="1010" loading="lazy" decoding="async" alt="Construcción de paredes de madera y techo de palma en un claro de la ladera" />
+          </a>
+          <figcaption>La casa de palma</figcaption>
+        </figure>
+        <figure>
+          <a href="images/alojamiento/camino-de-ladera.jpg" aria-label="Ampliar foto: El camino de la ladera">
+            <img src="images/alojamiento/camino-de-ladera-mini.jpg" width="640" height="482" loading="lazy" decoding="async" alt="Camino de tierra que bordea una colina verde bajo un cielo despejado" />
+          </a>
+          <figcaption>El camino de la ladera</figcaption>
+        </figure>
+        <figure>
+          <a href="images/alojamiento/montanas.jpg" aria-label="Ampliar foto: La luz sobre las montañas">
+            <img src="images/alojamiento/montanas-mini.jpg" width="640" height="482" loading="lazy" decoding="async" alt="Siluetas de montañas bajo nubes doradas y azules" />
+          </a>
+          <figcaption>La luz sobre las montañas</figcaption>
+        </figure>
+        <figure>
+          <a href="images/alojamiento/quebrada.jpg" aria-label="Ampliar foto: La quebrada">
+            <img src="images/alojamiento/quebrada-mini.jpg" width="640" height="850" loading="lazy" decoding="async" alt="Agua que desciende entre grandes rocas cubiertas de musgo" />
+          </a>
+          <figcaption>La quebrada</figcaption>
+        </figure>
+        <figure>
+          <a href="images/alojamiento/hortensia.jpg" aria-label="Ampliar foto: Hortensias del jardín">
+            <img src="images/alojamiento/hortensia-mini.jpg" width="640" height="482" loading="lazy" decoding="async" alt="Primer plano de una hortensia azul y violeta entre hojas verdes" />
+          </a>
+          <figcaption>Hortensias del jardín</figcaption>
+        </figure>
+        <figure>
+          <a href="images/alojamiento/hongos.jpg" aria-label="Ampliar foto: Un detalle del bosque">
+            <img src="images/alojamiento/hongos-mini.jpg" width="640" height="850" loading="lazy" decoding="async" alt="Pequeños hongos anaranjados en forma de copa sobre un tronco húmedo" />
+          </a>
+          <figcaption>Un detalle del bosque</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <dialog class="photo-viewer" id="photo-viewer" aria-label="Galería del alojamiento">
+      <form method="dialog"><button autofocus aria-label="Cerrar foto">Cerrar ×</button></form>
+      <figure>
+        <img alt="" id="viewer-image" />
+        <figcaption id="viewer-caption" aria-live="polite"></figcaption>
+      </figure>
+      <div class="viewer-controls">
+        <button type="button" data-step="-1">← Anterior</button>
+        <button type="button" data-step="1">Siguiente →</button>
+      </div>
+    </dialog>
+
+    <section id="metodo" class="section container">
+      <div class="retreat-box glass-card">
+        <span class="eyebrow">La propuesta de Diana Izquierdo</span>
+        <h2>Método Sekúra™</h2>
+        <p>La espiral comienza por sentir qué sucede y termina en una acción que se pueda revisar. Entre ambos momentos hay espacio para explorar, reunir perspectivas y cambiar de rumbo.</p>
+        <div class="category-buttons-row">
+          <button type="button" class="btn-primary" data-open-category="metodo-espiral">Recorrer los seis movimientos</button>
+          <button type="button" class="btn-secondary" data-open-category="pedagogia-cultivo">Cómo se aprende</button>
+          <button type="button" class="btn-secondary" data-open-category="cuidado">Acuerdos de cuidado</button>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacto" class="section container">
+      <div class="contact-box glass-card">
+        <span class="eyebrow">Pueblo Bello · Cesar · Colombia</span>
+        <h2>Conversa con Sekúra</h2>
+        <p>Escribe al proyecto de Diana Izquierdo para conocer las propuestas en desarrollo o conversar sobre una colaboración.</p>
+        <div class="contact-actions">
+          <a href="https://wa.me/573000000000?text=Hola%2C%20quisiera%20conocer%20el%20proyecto%20Sek%C3%BAra%20de%20Diana%20Izquierdo." target="_blank" rel="noopener" class="btn-primary">Escribir por WhatsApp</a>
+          <a href="mailto:contacto@sekura.com" class="btn-secondary">Enviar correo electrónico</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>Sekúra · Un proyecto de Diana Izquierdo · Pueblo Bello, Cesar</p>
+    <p lang="en">From Inner Maps to Living Territories</p>
+  </footer>
+
+  <div id="category-modal" class="modal-overlay" aria-hidden="true">
+    <div class="modal-dialog glass-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-header">
+        <div>
+          <span id="modal-eyebrow" class="eyebrow">INFORMACIÓN COMPLETA</span>
+          <h2 id="modal-title">Título de categoría</h2>
+        </div>
+        <button type="button" id="modal-close-btn" class="modal-close" aria-label="Cerrar">✕</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script>
+    if (window.netlifyIdentity) {
+      window.netlifyIdentity.on("init", user => {
+        if (!user) {
+          window.netlifyIdentity.on("login", () => {
+            document.location.href = "/admin/";
+          });
+        }
+      });
+    }
+  </script>
+  <script src="full-content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

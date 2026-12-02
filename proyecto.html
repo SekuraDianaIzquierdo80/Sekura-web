@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Proyecto, cartografías y bitácora | Sekúra de Diana Izquierdo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://identity.netlify.com/v1/netlify-identity-widget.js"></script>
+</head>
+<body>
+
+  <div class="aura-bg" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <div class="blob blob-4"></div>
+    <div class="blob blob-5"></div>
+    <div class="blob blob-6"></div>
+    <div class="blob blob-7"></div>
+  </div>
+
+  <svg class="nav-filter-defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <defs>
+      <filter id="nav-glass-refraction" color-interpolation-filters="sRGB">
+        <feTurbulence type="fractalNoise" baseFrequency="0.012 0.055" numOctaves="1" seed="7" result="ripple" />
+        <feDisplacementMap in="SourceGraphic" in2="ripple" scale="16" xChannelSelector="R" yChannelSelector="G" />
+      </filter>
+    </defs>
+  </svg>
+
+  <header class="navbar">
+    <a href="index.html#inicio" class="nav-brand">SEKÚRA<small>de Diana Izquierdo</small></a>
+    <nav class="nav-links" aria-label="Navegación principal">
+      <span class="nav-group" role="group" aria-label="Página principal">
+        <a href="index.html#directora">Fundadora</a>
+        <a href="index.html#servicios">Servicios</a>
+        <a href="index.html#alojamiento">Alojamiento</a>
+        <a href="index.html#metodo">Método</a>
+        <a href="index.html#contacto">Contacto</a>
+      </span>
+      <span class="nav-group nav-secondary" role="group" aria-label="Página del proyecto">
+        <a href="#generalidades">Proyecto</a>
+        <a href="#arquitectura">Cartografías</a>
+        <a href="#blog">Bitácora</a>
+        <progress class="nav-progress" max="100" value="0" aria-label="Progreso de lectura de esta página"></progress>
+      </span>
+    </nav>
+  </header>
+
+  <main class="project-page">
+    <section id="generalidades" class="section container">
+      <div class="section-header">
+        <span class="eyebrow">El proyecto</span>
+        <h1>Las raíces de Sekúra</h1>
+        <p class="section-desc">Diana Izquierdo parte de una idea de la psicología social que en Pueblo Bello se vuelve cotidiana. Para entender a alguien, también hay que conocer sus relaciones y su lugar en el mundo.</p>
+      </div>
+      <div class="grid-3">
+        <article class="glass-card">
+          <h3>El origen de la cartografía humana</h3>
+          <p>Una mudanza puede cambiar a la vez un oficio, una relación y la sensación de pertenencia. ¿Cómo situar todo eso en un mismo mapa?</p>
+          <button type="button" class="btn-secondary btn-sm" data-open-category="origen">Conocer el proyecto</button>
+        </article>
+        <article class="glass-card">
+          <h3>Pueblo Bello, café y cacao</h3>
+          <p>Seguir un grano desde el cultivo hasta la taza permite reconocer las manos, los conocimientos y los tiempos que hacen posible su sabor.</p>
+          <img src="images/sierra-sendero.jpg" alt="Sendero de piedra entre árboles" class="card-thumb" />
+          <button type="button" class="btn-secondary btn-sm" data-open-category="territorio-hospitalidad">Explorar el territorio</button>
+        </article>
+        <article class="glass-card">
+          <h3>Doce principios de cuidado</h3>
+          <p>Escuchar antes de intervenir, respetar la decisión de quien participa y devolver lo aprendido a quienes lo hicieron posible.</p>
+          <button type="button" class="btn-secondary btn-sm" data-open-category="filosofia-valores">Leer los doce principios</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="arquitectura" class="section container">
+      <div class="section-header">
+        <span class="eyebrow">Human Cartography™</span>
+        <h2>Cinco maneras de leer una experiencia</h2>
+        <p class="section-desc">Un mapa personal reúne lo que sientes, las historias que cuentas, los vínculos que te sostienen, el lugar que habitas y el momento de la vida en que te encuentras.</p>
+      </div>
+      <div class="grid-3">
+        <article class="glass-card">
+          <h3>Las cinco cartografías</h3>
+          <p>Una pregunta distinta en cada mapa ayuda a reconocer recursos, tensiones y decisiones pendientes.</p>
+          <button type="button" class="btn-secondary btn-sm" data-open-category="human-cartography">Recorrer los mapas</button>
+        </article>
+        <article class="glass-card">
+          <h3>Psicología, símbolo y saberes vivos</h3>
+          <p>Un hallazgo psicológico, una imagen que despierta un recuerdo y un saber compartido por una comunidad tienen orígenes y alcances distintos.</p>
+          <img src="images/sierra-cascada.jpg" alt="Agua que cae entre rocas cubiertas de musgo" class="card-thumb" />
+          <button type="button" class="btn-secondary btn-sm" data-open-category="fundamentos-limites">Conocer los fundamentos</button>
+        </article>
+        <article class="glass-card">
+          <h3>Acompañamiento y experiencias</h3>
+          <p>La cartografía personal, el trabajo con equipos y la formación se pueden realizar a distancia. En Pueblo Bello, el alojamiento permite profundizar en el proceso con tiempo para caminar, conversar y aprender en el territorio.</p>
+          <button type="button" class="btn-secondary btn-sm" data-open-category="ecosistema-crecimiento">Ver las propuestas</button>
+        </article>
+      </div>
+    </section>
+
+    <section id="blog" class="section container">
+      <div class="section-header">
+        <span class="eyebrow">Sekúra · Diana Izquierdo</span>
+        <h2>Bitácora</h2>
+      </div>
+      <article class="glass-card journal-entry">
+        <h3>Cultivar antes que acelerar</h3>
+        <p>Quien visita un cultivo el día de la cosecha ve apenas una parte del trabajo. Para llegar a ese fruto alguien eligió una semilla, atendió la tierra y observó cambios pequeños durante semanas. En Pueblo Bello, el café y el cacao ofrecen una manera concreta de pensar el tiempo que pide una decisión.</p>
+        <p>Imagina que estás considerando un cambio de trabajo. Antes de fijar una fecha, podrías dedicar una semana a observar cuándo aparece el cansancio, qué tareas siguen teniendo sentido y con quién podrías hablar de lo que te preocupa. Son observaciones que ayudan a distinguir el deseo de cambiar de las condiciones necesarias para hacerlo.</p>
+        <p>En la cartografía humana que propone Diana Izquierdo, ese registro puede conducir a un primer paso proporcionado. Una conversación, un ajuste de horario o una prueba breve dejan algo que observar. Al volver sobre la decisión, la pregunta ya tiene historia: ¿qué cambió para ti y para quienes comparten contigo esa jornada?</p>
+      </article>
+      <div id="blog-posts-container" class="grid-3"></div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>Sekúra · Un proyecto de Diana Izquierdo · Pueblo Bello, Cesar</p>
+    <p lang="en">From Inner Maps to Living Territories</p>
+  </footer>
+
+  <div id="category-modal" class="modal-overlay" aria-hidden="true">
+    <div class="modal-dialog glass-card" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+      <div class="modal-header">
+        <div>
+          <span id="modal-eyebrow" class="eyebrow">INFORMACIÓN COMPLETA</span>
+          <h2 id="modal-title">Título de categoría</h2>
+        </div>
+        <button type="button" id="modal-close-btn" class="modal-close" aria-label="Cerrar">✕</button>
+      </div>
+      <div id="modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <script>
+    if (window.netlifyIdentity) {
+      window.netlifyIdentity.on("init", user => {
+        if (!user) {
+          window.netlifyIdentity.on("login", () => {
+            document.location.href = "/admin/";
+          });
+        }
+      });
+    }
+  </script>
+  <script src="full-content.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
