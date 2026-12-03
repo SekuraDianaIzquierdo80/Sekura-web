@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Proyecto, cartografías y bitácora | Sekúra de Diana Izquierdo</title>
+  <title>Proyecto, cartografías y bitácora | Sékura de Diana Izquierdo</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -32,13 +32,14 @@
   </svg>
 
   <header class="navbar">
-    <a href="index.html#inicio" class="nav-brand">SEKÚRA<small>de Diana Izquierdo</small></a>
-    <nav class="nav-links" aria-label="Navegación principal">
+    <a href="index.html#inicio" class="nav-brand">SÉKURA<small>de Diana Izquierdo</small></a>
+    <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="indice"><span aria-hidden="true">☰</span> Menú</button>
+    <nav id="indice" class="nav-links" aria-label="Navegación principal">
       <span class="nav-group" role="group" aria-label="Página principal">
         <a href="index.html#directora">Fundadora</a>
         <a href="index.html#servicios">Servicios</a>
-        <a href="index.html#alojamiento">Alojamiento</a>
         <a href="index.html#metodo">Método</a>
+        <a href="index.html#alojamiento">Alojamiento</a>
         <a href="index.html#contacto">Contacto</a>
       </span>
       <span class="nav-group nav-secondary" role="group" aria-label="Página del proyecto">
@@ -54,7 +55,7 @@
     <section id="generalidades" class="section container">
       <div class="section-header">
         <span class="eyebrow">El proyecto</span>
-        <h1>Las raíces de Sekúra</h1>
+        <h1>Las raíces de Sékura</h1>
         <p class="section-desc">Diana Izquierdo parte de una idea de la psicología social que en Pueblo Bello se vuelve cotidiana. Para entender a alguien, también hay que conocer sus relaciones y su lugar en el mundo.</p>
       </div>
       <div class="grid-3">
@@ -66,7 +67,10 @@
         <article class="glass-card">
           <h3>Pueblo Bello, café y cacao</h3>
           <p>Seguir un grano desde el cultivo hasta la taza permite reconocer las manos, los conocimientos y los tiempos que hacen posible su sabor.</p>
-          <img src="images/sierra-sendero.jpg" alt="Sendero de piedra entre árboles" class="card-thumb" />
+          <figure class="captioned-photo">
+            <img src="images/sierra-sendero.jpg" alt="Sendero de piedra entre árboles" class="card-thumb" />
+            <figcaption>Sendero entre los árboles</figcaption>
+          </figure>
           <button type="button" class="btn-secondary btn-sm" data-open-category="territorio-hospitalidad">Explorar el territorio</button>
         </article>
         <article class="glass-card">
@@ -92,7 +96,10 @@
         <article class="glass-card">
           <h3>Psicología, símbolo y saberes vivos</h3>
           <p>Un hallazgo psicológico, una imagen que despierta un recuerdo y un saber compartido por una comunidad tienen orígenes y alcances distintos.</p>
-          <img src="images/sierra-cascada.jpg" alt="Agua que cae entre rocas cubiertas de musgo" class="card-thumb" />
+          <figure class="captioned-photo">
+            <img src="images/sierra-cascada.jpg" alt="Agua que cae entre rocas cubiertas de musgo" class="card-thumb" />
+            <figcaption>Cascada entre las rocas</figcaption>
+          </figure>
           <button type="button" class="btn-secondary btn-sm" data-open-category="fundamentos-limites">Conocer los fundamentos</button>
         </article>
         <article class="glass-card">
@@ -105,7 +112,7 @@
 
     <section id="blog" class="section container">
       <div class="section-header">
-        <span class="eyebrow">Sekúra · Diana Izquierdo</span>
+        <span class="eyebrow">Sékura · Diana Izquierdo</span>
         <h2>Bitácora</h2>
       </div>
       <article class="glass-card journal-entry">
@@ -120,7 +127,7 @@
   </main>
 
   <footer class="footer">
-    <p>Sekúra · Un proyecto de Diana Izquierdo · Pueblo Bello, Cesar</p>
+    <p>Sékura · Un proyecto de Diana Izquierdo · Pueblo Bello, Cesar</p>
     <p lang="en">From Inner Maps to Living Territories</p>
   </footer>
 

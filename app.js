@@ -79,11 +79,11 @@ function initCategoryModal() {
 
 function initPhotoPortfolio() {
   const viewer = document.getElementById('photo-viewer');
-  const links = Array.from(document.querySelectorAll('.photo-portfolio figure a'));
-  if (!links.length || !viewer || typeof viewer.showModal !== 'function') return;
+  if (!viewer || typeof viewer.showModal !== 'function') return;
 
   const image = viewer.querySelector('#viewer-image');
   const caption = viewer.querySelector('#viewer-caption');
+  let links = [];
   let current = 0;
 
   function showPhoto(index) {
@@ -95,12 +95,16 @@ function initPhotoPortfolio() {
     caption.textContent = title + ' · ' + (current + 1) + ' de ' + links.length;
   }
 
-  links.forEach((link, index) => {
-    link.addEventListener('click', event => {
-      if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
-      event.preventDefault();
-      showPhoto(index);
-      viewer.showModal();
+  document.querySelectorAll('[data-photo-gallery]').forEach(gallery => {
+    const photos = Array.from(gallery.querySelectorAll('figure a'));
+    photos.forEach((link, index) => {
+      link.addEventListener('click', event => {
+        if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+        event.preventDefault();
+        links = photos;
+        showPhoto(index);
+        viewer.showModal();
+      });
     });
   });
 
@@ -121,10 +125,11 @@ function initReadingProgress() {
   const group = meter.closest('.nav-group');
   const nav = group.closest('nav');
   const bar = nav.closest('header');
-  const sections = Array.from(group.querySelectorAll('a'), link => ({
-    link,
-    section: document.getElementById(link.hash.slice(1))
-  }));
+  const sectionLinks = new Map(Array.from(group.querySelectorAll('a'), link => [link.hash.slice(1), link]));
+  const sections = Array.from(document.querySelectorAll('main section[id]'), section => ({
+    section,
+    link: sectionLinks.get(section.dataset.navSection || section.id)
+  })).filter(entry => entry.link);
   let active = null;
   let frame = 0;
 
@@ -163,6 +168,43 @@ function initReadingProgress() {
   update();
 }
 
+function initCompactNav() {
+  const toggle = document.querySelector('.nav-toggle');
+  if (!toggle) return;
+  const bar = toggle.closest('.navbar');
+  const nav = document.getElementById(toggle.getAttribute('aria-controls'));
+  const compact = matchMedia('(max-width: 700px), (pointer: coarse) and (max-width: 950px) and (max-height: 500px)');
+
+  function setOpen(open) {
+    toggle.setAttribute('aria-expanded', String(open));
+    nav.hidden = compact.matches && !open;
+  }
+  function syncLayout() {
+    const focusInNav = nav.contains(document.activeElement);
+    bar.toggleAttribute('data-compact', compact.matches);
+    setOpen(false);
+    if (compact.matches && focusInNav) toggle.focus();
+  }
+  toggle.addEventListener('click', () => setOpen(nav.hidden));
+  bar.addEventListener('click', event => {
+    if (event.target.closest('a')) setOpen(false);
+  });
+  document.addEventListener('pointerdown', event => {
+    if (!bar.contains(event.target)) setOpen(false);
+  });
+  bar.addEventListener('focusout', event => {
+    if (event.relatedTarget && !bar.contains(event.relatedTarget)) setOpen(false);
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && compact.matches && !nav.hidden) {
+      setOpen(false);
+      toggle.focus();
+    }
+  });
+  compact.addEventListener('change', syncLayout);
+  syncLayout();
+}
+
 function initElasticNav() {
   const bar = document.querySelector('.navbar');
   if (!bar || !CSS.supports('clip-path', 'path(evenodd, "M0 0H10V10Z")')) return;
@@ -172,6 +214,13 @@ function initElasticNav() {
   let expanded = null;
 
   function draw() {
+    if (bar.hasAttribute('data-compact')) {
+      bar.removeAttribute('data-elastic');
+      hovered = null;
+      expanded?.removeAttribute('data-expanded');
+      expanded = null;
+      return;
+    }
     const focused = bar.querySelector('a:focus-visible');
     const link = motion.matches ? hovered || focused : null;
     if (expanded !== link) {
@@ -227,6 +276,7 @@ function initElasticNav() {
 }
 
 document.addEventListener('DOMContentLoaded', () => {
+  initCompactNav();
   initElasticNav();
   initReadingProgress();
   initPhotoPortfolio();
